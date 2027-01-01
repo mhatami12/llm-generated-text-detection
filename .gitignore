@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+cache/
+data/
+tmp_ft/
+finetuned_models/
+*.zip
+.env
